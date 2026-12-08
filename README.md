@@ -5,15 +5,12 @@
 
 <br>
 
-Final-year Industrial Management Engineering student at **[EMINES – UM6P](https://emines-ingenieur.org/)**, with a Data Science minor at **École Polytechnique**.
+Final-year Industrial Management Engineering student at **[EMINES – UM6P](https://emines-ingenieur.org/)**, with a Data Science minor.
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:fares.elhamdaoui@emines.um6p.ma"><img src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
-### Selected work
 
-- **[Industrial Operations Data Platform](https://github.com/YOUR-USERNAME/REPO)**: end-to-end data pipeline and analytics for industrial operations.
-- **[DonkeyCar](https://github.com/AymaneLaabadi/donkeycar)**: learned driving policies in simulation (team project).
 
 ### Stack
 

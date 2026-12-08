@@ -5,7 +5,7 @@
 
 <br>
 
-Final-year Industrial Management Engineering student at **[EMINES – UM6P]([https://emines-ingenieur.org/](https://um6p.ma/fr/emines-school-industrial-management))**, with a Data Science minor.
+Final-year Industrial Management Engineering student at **[EMINES – UM6P](https://um6p.ma/fr/emines-school-industrial-management)**, with a Data Science minor.
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:fares.elhamdaoui@emines.um6p.ma"><img src="https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>

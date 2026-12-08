@@ -16,4 +16,4 @@ Final-year Industrial Management Engineering student at **[EMINES – UM6P](http
 
 `Python` · `NumPy` · `pandas` · `scikit-learn` · `PyTorch` · `SQL` · `Git`
 
-<sub>Open to research internships from March 2027.</sub>
+<sub>Open to end of studies internship from April 2027.</sub>
